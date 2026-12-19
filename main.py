@@ -1,4 +1,4 @@
-from flask import Flask, redirect, url_for, request, render_template, abort
+from flask import Flask, url_for, render_template, abort
 from settings import *
 from db_scripts import *
 
